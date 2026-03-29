@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>মার্কেটিং প্ল্যাটফর্ম</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background-color: #f0f2f5; }
+        nav { background: #007bff; color: white; padding: 15px; text-align: center; font-size: 24px; font-weight: bold; }
+        .hero { padding: 40px 20px; text-align: center; background: white; margin-bottom: 20px; }
+        .btn { background: #28a745; color: white; padding: 12px 25px; text-decoration: none; border-radius: 5px; display: inline-block; margin-top: 15px; }
+        .container { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 20px; }
+        .card { background: white; padding: 20px; border-radius: 8px; width: 250px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); text-align: center; }
+    </style>
+</head>
+<body>
+
+<nav>Online Marketing Platform</nav>
+
+<div class="hero">
+    <h1>আপনার ডিজিটাল ব্যবসা শুরু করুন আজই</h1>
+    <p>সেরা মার্কেটিং সলিউশন এখন আপনার হাতের মুঠোয়।</p>
+    <a href="#" class="btn">এখনই শুরু করুন</a>
+</div>
+
+<div class="container">
+    <div class="card">
+        <h3>সোশ্যাল মিডিয়া</h3>
+        <p>ফেসবুক ও ইনস্টাগ্রাম মার্কেটিং সার্ভিস।</p>
+    </div>
+    <div class="card">
+        <h3>SEO সার্ভিস</h3>
+        <p>আপনার সাইটকে আনুন গুগল সার্চের প্রথমে।</p>
+    </div>
+    <div class="card">
+        <h3>অ্যাফিলিয়েট</h3>
+        <p>আমাদের সাথে কাজ করে আয় করুন।</p>
+    </div>
+</div>
+
+</body>
+</html>
